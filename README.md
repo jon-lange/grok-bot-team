@@ -1,3 +1,7 @@
+> **Historical playbook · maintenance ended 5 December 2026**
+>
+> This repository records an earlier personal Grok Bot setup. Its prompts and provider-specific instructions are no longer maintained. For my current engineering methods, see [LangSpan Skills](https://github.com/Langspan/skills).
+
 # How I run a team of Grok Bots
 
 I got tired of one chat that tried to do everything. So I split the work across specialists and made one of them the only person I talk to day to day.
